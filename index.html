@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <title>Loyal Friend</title>
+</head>
+<body>
+    <div class="main-container">
+        <div class="navbar">
+            <a href="#" class="logo" data-aos="zoom-in" data-aos-duration="1000" >
+                <img src="logo.png" alt="">
+            </a>
+            <ul id="sidemenu">
+                
+             
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="https://maps.app.goo.gl/DZogyDuvNhx6fma89?g_st=ac">موقعنا </a></li>
+
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="منتجاتنا.html">صور الحيوانات  </a></li>
+              
+            </ul>
+            
+            <div class="nav-btn" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="700">
+             
+                <button id="toggleBtn" class="toggle-btn">
+                    <img src="bar-icon.png" alt="">
+                </button>
+            </div>
+        </div>
+            <div class="bottom-content">
+                <div class="bottom-left">
+                    <h1 data-aos="fade-right" data-aos-duration="1000" data-aos-delay="300">Animals <br>Club <br>Assiut  </h1>
+                    <p data-aos="fade-left" data-aos-duration="1000" data-aos-delay="1100">حل متخصص في بيع ورعاية الحيوانات الأليفة، نوفر مستلزمات متكاملة، أطعمة صحية، وإرشادات تربية تضمن أفضل رعاية لحيوانك الأليف</p>
+                   <div class="btn-sec">
+    <!-- Social Links -->
+    <div class="social-links" data-aos="flip-down" data-aos-duration="1000" data-aos-delay="1200">
+        <a href="https://www.instagram.com/animals_club_assuit?igsh=MWtseTQ4MzhsMTNqag==" target="_blank" style="--color:#E4405F;">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+       
+        <a href="https://www.facebook.com/share/1CBF7ZoSmj/" target="_blank" style="--color:#1877F2;">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://wa.me/201202423023" target="_blank" style="--color:#25D366;">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="https://www.tiktok.com/@abanobashikoo?_r=1&_t=ZS-93eREQuQ4AR" target="_blank" style="--color:#e0d2d2;">
+            <i class="fa-brands fa-tiktok"></i>
+        </a>
+    </div>
+</div>
+
+                </div>
+                
+                <div class="bottom-right">
+                    <img src="bg-effact.png" alt="" class="bg-effect" data-aos="zoom-in" data-aos-duration="1000">
+                    <img src="shoes-img.png" alt="" class="shoes-img" data-aos="zoom-out" data-aos-duration="2000">
+                </div>
+            </div>
+    </div>
+    
+    
+    <script>
+        const toggleBtn = document.getElementById("toggleBtn")
+        const sideMenu = document.getElementById("sidemenu")
+
+        toggleBtn.addEventListener("click", () => {
+            sideMenu.classList.toggle("active")
+        })
+    </script>
+      <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+      <script>
+        AOS.init({offset:0});
+      </script>
+</body>
+</html>
